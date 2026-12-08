@@ -4,6 +4,9 @@ import { notFound } from "next/navigation";
 import { products, getProduct } from "@/data/products";
 import { createMetadata, SITE_URL } from "@/lib/seo";
 import AddToCart from "@/components/AddToCart";
+import FAQSection from "@/components/FAQSection";
+import { productFAQs } from "@/data/faqs";
+import { breadcrumbSchema } from "@/lib/schema";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -58,6 +61,21 @@ export default async function ProductPage({ params }: Props) {
     },
   };
 
+  const breadcrumbs = breadcrumbSchema([
+    {
+      name: "Home",
+      url: SITE_URL,
+    },
+    {
+      name: "Products",
+      url: `${SITE_URL}/products`,
+    },
+    {
+      name: product.name,
+      url: productUrl,
+    },
+  ]);
+
   return (
     <section className="section container">
       <nav aria-label="Breadcrumb" className="breadcrumbs">
@@ -99,6 +117,23 @@ export default async function ProductPage({ params }: Props) {
             <p>✓ Secure checkout (demo only)</p>
             <p>✓ Easy shopping experience</p>
           </div>
+          <FAQSection
+            title={`Questions about ${product.name}`}
+            faqs={
+              productFAQs[
+              product.slug as keyof typeof productFAQs
+              ] || []
+            }
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify([
+                schema,
+                breadcrumbs,
+              ]).replace(/</g, "\\u003c"),
+            }}
+          />
         </div>
       </div>
     </section>

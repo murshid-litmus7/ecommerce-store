@@ -8,10 +8,10 @@ export default function Header() {
         <Link href="/" className="logo">FORMA.</Link>
         <nav>
           <Link href="/">Home</Link>
-          <Link href="/products">Shop All</Link>
-          <Link href="/products?category=Clothing">Clothing</Link>
-          <Link href="/products?category=Footwear">Footwear</Link>
-          <Link href="/products?category=Accessories">Accessories</Link>
+          {/* <Link href="/category">Shop All</Link> */}
+          <Link href="/category/Clothing">Clothing</Link>
+          <Link href="/category/Footwear">Footwear</Link>
+          <Link href="/category/Accessories">Accessories</Link>
         </nav>
         <Link href="/products" className="cart-link">
           Explore Store →

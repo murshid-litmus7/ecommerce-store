@@ -112,3 +112,6 @@ export const products: Product[] = [
 
 export const getProduct = (slug: string) =>
   products.find((product) => product.slug === slug);
+
+export const getCategory = (slug: string) =>
+  products.find((product) => product.category === slug);

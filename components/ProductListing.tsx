@@ -36,6 +36,7 @@ export default function ProductListing({
   return (
     <>
       <div className="listing-controls">
+        {selectedCategory}
         <input
           value={search}
           onChange={(e) => setSearch(e.target.value)}

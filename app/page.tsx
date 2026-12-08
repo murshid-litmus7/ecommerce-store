@@ -4,6 +4,10 @@ import Image from "next/image";
 import ProductCard from "@/components/ProductCard";
 import { products } from "@/data/products";
 import { createMetadata } from "@/lib/seo";
+import {
+  organizationSchema,
+  websiteSchema,
+} from "@/lib/schema";
 
 export const metadata = createMetadata({
   title: "Modern Clothing, Footwear & Accessories",
@@ -73,6 +77,35 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section container">
+        <p className="eyebrow">ABOUT FORMA</p>
+
+        <h2>What is FORMA?</h2>
+
+        <p>
+          FORMA is an online fashion and lifestyle store
+          offering contemporary clothing, footwear and
+          everyday accessories. Discover versatile
+          essentials designed for modern everyday living.
+        </p>
+
+        <h2>What products can you find at FORMA?</h2>
+
+        <p>
+          FORMA offers clothing, footwear and accessories
+          including linen shirts, cotton T-shirts,
+          sneakers, tote bags and sunglasses.
+        </p>
+
+        <h2>How can you shop at FORMA?</h2>
+
+        <p>
+          Browse our product collections, explore product
+          descriptions, compare available sizes and colors,
+          and select your preferred products.
+        </p>
+      </section>
+
       <section className="promo container">
         <p>LESS, BUT BETTER.</p>
         <h2>Build a wardrobe<br />that lasts.</h2>
@@ -80,6 +113,15 @@ export default function HomePage() {
           Shop the collection
         </Link>
       </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            organizationSchema(),
+            websiteSchema(),
+          ]).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

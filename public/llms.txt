@@ -1,0 +1,32 @@
+# FORMA
+
+> FORMA is an online fashion and lifestyle store
+> offering clothing, footwear and everyday accessories.
+
+## Main Pages
+
+- Homepage: https://ecommerce-store-rho-lac.vercel.app/
+- Products: https://ecommerce-store-rho-lac.vercel.app/products
+
+## Product Categories
+
+- Clothing: https://ecommerce-store-rho-lac.vercel.app/category/clothing
+- Footwear: https://ecommerce-store-rho-lac.vercel.app/category/footwear
+- Accessories: https://ecommerce-store-rho-lac.vercel.app/category/accessories
+
+## Featured Products
+
+- Classic Linen Shirt:
+  https://ecommerce-store-rho-lac.vercel.app/product/classic-linen-shirt
+
+- Minimalist Sneakers:
+  https://ecommerce-store-rho-lac.vercel.app/product/minimalist-sneakers
+
+- Everyday Tote Bag:
+  https://ecommerce-store-rho-lac.vercel.app/product/everyday-tote
+
+## Website Information
+
+- Platform: Next.js
+- Website type: E-commerce
+- Main categories: Clothing, Footwear, Accessories
