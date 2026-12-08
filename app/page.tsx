@@ -33,9 +33,6 @@ export default function HomePage() {
           <p>THE NEW EVERYDAY</p>
           <h1>Style that speaks<br />without saying.</h1>
           <p>Discover timeless essentials made for everyday living.</p>
-          <Link href="/products" className="btn">
-            Explore Collection →
-          </Link>
         </div>
       </section>
 
@@ -50,7 +47,7 @@ export default function HomePage() {
         <div className="category-grid">
           {["Clothing", "Footwear", "Accessories"].map((category) => (
             <Link
-              href={`/products?category=${category}`}
+              href={`/category/${category}`}
               className="category-card"
               key={category}
             >
@@ -62,14 +59,6 @@ export default function HomePage() {
       </section>
 
       <section className="section container">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">THE EDIT</p>
-            <h2>Featured essentials</h2>
-          </div>
-          <Link href="/products">View all →</Link>
-        </div>
-
         <div className="product-grid">
           {featured.map((product) => (
             <ProductCard key={product.id} product={product} />
@@ -104,14 +93,6 @@ export default function HomePage() {
           descriptions, compare available sizes and colors,
           and select your preferred products.
         </p>
-      </section>
-
-      <section className="promo container">
-        <p>LESS, BUT BETTER.</p>
-        <h2>Build a wardrobe<br />that lasts.</h2>
-        <Link href="/products" className="btn">
-          Shop the collection
-        </Link>
       </section>
       <script
         type="application/ld+json"

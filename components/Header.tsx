@@ -13,7 +13,7 @@ export default function Header() {
           <Link href="/category/Footwear">Footwear</Link>
           <Link href="/category/Accessories">Accessories</Link>
         </nav>
-        <Link href="/products" className="cart-link">
+        <Link href="/category/All" className="cart-link">
           Explore Store →
         </Link>
       </div>

@@ -20,7 +20,7 @@ export const metadata = createMetadata({
   title: "Shop All Products | Clothing, Shoes & Accessories",
   description:
     "Explore clothing, footwear and accessories at FORMA.",
-  path: "/products",
+  path: "/category/All",
 });
 
 function ProductsFallback() {
@@ -35,7 +35,7 @@ export default async function ProductsPage({ params }: Props) {
   const { slug } = await params;
 
   const category = getCategory(slug);
-  if (!category) notFound();
+  if (!category && slug !== 'All') notFound();
   
   return (
     <section className="section container">
