@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   description:
     "Discover contemporary clothing, footwear and accessories at FORMA.",
   applicationName: "FORMA",
+  verification: {
+    google: "r2kujljBuO9luZASW6FORFR-9ohvjHkhaMF-t1zVD-w",
+  },
 };
 
 export default function RootLayout({
