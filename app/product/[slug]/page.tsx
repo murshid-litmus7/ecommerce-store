@@ -68,7 +68,7 @@ export default async function ProductPage({ params }: Props) {
     },
     {
       name: "Products",
-      url: `${SITE_URL}/all`,
+      url: `${SITE_URL}/products`,
     },
     {
       name: product.name,
@@ -79,7 +79,7 @@ export default async function ProductPage({ params }: Props) {
   return (
     <section className="section container">
       <nav aria-label="Breadcrumb" className="breadcrumbs">
-        <a href="/">Home</a> / <a href="/category/All">Products</a> / {product.name}
+        <a href="/">Home</a> / <a href="/products">Products</a> / {product.name}
       </nav>
 
       <script

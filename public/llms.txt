@@ -10,9 +10,9 @@
 
 ## Product Categories
 
-- Clothing: https://ecommerce-store-rho-lac.vercel.app/category/clothing
-- Footwear: https://ecommerce-store-rho-lac.vercel.app/category/footwear
-- Accessories: https://ecommerce-store-rho-lac.vercel.app/category/accessories
+- Clothing: https://ecommerce-store-rho-lac.vercel.app/category/Clothing
+- Footwear: https://ecommerce-store-rho-lac.vercel.app/category/Footwear
+- Accessories: https://ecommerce-store-rho-lac.vercel.app/category/Accessories
 
 ## Featured Products
 

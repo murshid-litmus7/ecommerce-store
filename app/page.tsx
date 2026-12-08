@@ -33,6 +33,9 @@ export default function HomePage() {
           <p>THE NEW EVERYDAY</p>
           <h1>Style that speaks<br />without saying.</h1>
           <p>Discover timeless essentials made for everyday living.</p>
+          <Link href="/products" className="btn">
+            Explore Collection →
+          </Link>
         </div>
       </section>
 

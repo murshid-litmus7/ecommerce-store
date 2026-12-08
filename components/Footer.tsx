@@ -11,7 +11,7 @@ export default function Footer() {
         </div>
         <div>
           <Link href="/">Home</Link>
-          <Link href="/category/All">Shop</Link>
+          <Link href="/products">Shop</Link>
         </div>
         <p>© 2026 FORMA. All rights reserved.</p>
       </div>

@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${SITE_URL}/category/All`,
+      url: `${SITE_URL}/products`,
       lastModified: new Date(),
       changeFrequency: "daily",
       priority: 0.9,
